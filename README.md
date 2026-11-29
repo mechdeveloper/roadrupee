@@ -2,7 +2,7 @@
 
 **Where did the repair money go, and did the fix hold?**
 
-🌐 **Live app: https://roadrupee-frontend.graygrass-b61bee71.centralindia.azurecontainerapps.io**
+🖥️ **Run it locally:** `docker compose up --build`, then open http://localhost:3000 (see [Run it](#run-it)). The hackathon deployment has been taken down.
 
 🎬 **Demo video (1 min 46 s): https://youtu.be/XPlHn3igGvo**
 
@@ -34,10 +34,10 @@ The interface is in English, हिन्दी and मराठी (toggle in t
 ### Where to look
 | Judging criterion | Where in the app |
 |---|---|
-| Audit accuracy | [`/audit`](https://roadrupee-frontend.graygrass-b61bee71.centralindia.azurecontainerapps.io/audit) and `/api/flags.csv` (below, 391 audit findings); each flag's evidence page, e.g. `/flag/F0001` |
+| Audit accuracy | `/audit` and `/api/flags.csv` (below, 391 audit findings); each flag's evidence page, e.g. `/flag/F0001` |
 | Fair accountability | A ward page → "Did the fixes hold?"; `/contractors` and `/contractor/CT04` |
 | Budget smarts | A ward page → "Where should the next rupee go?"; `/plan`; full ranking: `GET /api/plan.csv` (267 rows, one per ward × ranked road segment, with each score part, method, cost and `within_budget`) |
-| Connects the trail | [`/trace`](https://roadrupee-frontend.graygrass-b61bee71.centralindia.azurecontainerapps.io/trace); the funnel below, live at `GET /api/trail-summary` and on the home page |
+| Connects the trail | `/trace`; the funnel below, live at `GET /api/trail-summary` and on the home page |
 | Usable + demo | Home, the language toggle, officer mode (`/ward/t?mode=officer`), print and share |
 
 ### Connects the trail (complaint funnel)
@@ -108,7 +108,7 @@ The recommended method is the one with the **lowest 30-day reopen rate** among t
 ### A 2-minute demo path
 1. **Home** (`/`, 0:00): the ₹3.07 Cr headline counts up, the ₹100 bar cracks, the map and league table sit side by side.
 2. **Ward** (0:25): click **T** (Mulund) → "Where did the money go?" (contractor bars, flow chart) → "Did the fixes hold?" (monsoon timeline, verdict) → try **officer mode** for Print and CSV.
-3. **Flag evidence** (0:55): "Worth checking" → a flag, e.g. [`/flag/F0001`](https://roadrupee-frontend.graygrass-b61bee71.centralindia.azurecontainerapps.io/flag/F0001): the claim, how we checked it, the context, Claude's view, the RTI draft.
+3. **Flag evidence** (0:55): "Worth checking" → a flag, e.g. `/flag/F0001`: the claim, how we checked it, the context, Claude's view, the RTI draft.
 4. **Trace in Marathi** (1:25): paste `Madanpura मध्ये पाणी साचले आहे, गाड्या अडकल्या आहेत. पंप पाठवा.` into the home box → the six-step trail, a Marathi answer and the Marathi RTI draft. Switch the language toggle to मराठी.
 5. **Next rupee** (1:45): ward **G/S** → "Where should the next rupee go?": tick roads and watch the budget bar fill; Print.
 
